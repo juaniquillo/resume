@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "84e7ddbe3e46263e40d0f82af0609a73",
+    "content-hash": "97c63f381a3ab96173215c452ff04a67",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -1392,16 +1392,16 @@
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "3.2.0",
+            "version": "3.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "a201cc78db93065f891278f86eaeaa1c97c5a158"
+                "reference": "fbbdca5f4c31a35fa8e065b39fcffb08cbb583af"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/a201cc78db93065f891278f86eaeaa1c97c5a158",
-                "reference": "a201cc78db93065f891278f86eaeaa1c97c5a158",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/fbbdca5f4c31a35fa8e065b39fcffb08cbb583af",
+                "reference": "fbbdca5f4c31a35fa8e065b39fcffb08cbb583af",
                 "shasum": ""
             },
             "require": {
@@ -1456,7 +1456,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/3.2.0"
+                "source": "https://github.com/guzzle/promises/tree/3.2.1"
             },
             "funding": [
                 {
@@ -1472,21 +1472,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-21T03:48:02+00:00",
-            "published-time": "2026-11-21T03:48:27+00:00"
+            "time": "2026-12-25T19:48:26+00:00",
+            "published-time": "2026-12-25T19:49:37+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "3.7.0",
+            "version": "3.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
+                "reference": "82a3b59c8ce7768139eb23cc8cf12749466f7252"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/97cc897a292daba6e5d89d864d9012edb8d2d2f4",
-                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/82a3b59c8ce7768139eb23cc8cf12749466f7252",
+                "reference": "82a3b59c8ce7768139eb23cc8cf12749466f7252",
                 "shasum": ""
             },
             "require": {
@@ -1578,7 +1578,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/3.7.0"
+                "source": "https://github.com/guzzle/psr7/tree/3.8.0"
             },
             "funding": [
                 {
@@ -1594,8 +1594,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-17T02:59:12+00:00",
-            "published-time": "2026-12-17T02:59:37+00:00"
+            "time": "2026-12-25T19:44:44+00:00",
+            "published-time": "2026-12-25T19:45:15+00:00"
         },
         {
             "name": "guzzlehttp/uri-template",
@@ -1686,20 +1686,20 @@
         },
         {
             "name": "juaniquillo/base-backend-component",
-            "version": "v0.1.0",
+            "version": "v0.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/juaniquillo/base-backend-component.git",
-                "reference": "890fed25a1ef4fb2751b43998850229e5c17b61d"
+                "reference": "b628aa53212e525c5439d4ab3f91a881fc020bf4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/juaniquillo/base-backend-component/zipball/890fed25a1ef4fb2751b43998850229e5c17b61d",
-                "reference": "890fed25a1ef4fb2751b43998850229e5c17b61d",
+                "url": "https://api.github.com/repos/juaniquillo/base-backend-component/zipball/b628aa53212e525c5439d4ab3f91a881fc020bf4",
+                "reference": "b628aa53212e525c5439d4ab3f91a881fc020bf4",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.3",
+                "php": "^8.4",
                 "psr/simple-cache": "^3.0"
             },
             "require-dev": {
@@ -1737,32 +1737,33 @@
             ],
             "support": {
                 "issues": "https://github.com/juaniquillo/base-backend-component/issues",
-                "source": "https://github.com/juaniquillo/base-backend-component/tree/v0.1.0"
+                "source": "https://github.com/juaniquillo/base-backend-component/tree/v0.2.0"
             },
-            "time": "2026-11-11T16:38:32+00:00",
-            "published-time": "2026-11-11T16:40:24+00:00"
+            "time": "2026-12-24T15:31:05+00:00",
+            "published-time": "2026-12-24T15:31:34+00:00"
         },
         {
             "name": "juaniquillo/crud-assistant",
-            "version": "0.3.0",
+            "version": "0.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/juaniquillo/crud-assistant.git",
-                "reference": "c248ce227043c05ec2524ea102f1eb8ed033da15"
+                "reference": "f92eb4c21e53604492e1772ea903d6d23ba6ccff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/juaniquillo/crud-assistant/zipball/c248ce227043c05ec2524ea102f1eb8ed033da15",
-                "reference": "c248ce227043c05ec2524ea102f1eb8ed033da15",
+                "url": "https://api.github.com/repos/juaniquillo/crud-assistant/zipball/f92eb4c21e53604492e1772ea903d6d23ba6ccff",
+                "reference": "f92eb4c21e53604492e1772ea903d6d23ba6ccff",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.3"
+                "php": "^8.4"
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.68",
                 "phpstan/phpstan": "^2.1",
-                "phpunit/phpunit": "^12"
+                "phpunit/phpunit": "^12",
+                "rector/rector": "^2.9"
             },
             "type": "library",
             "autoload": {
@@ -1788,31 +1789,31 @@
                 "crud-assistant"
             ],
             "support": {
-                "source": "https://github.com/juaniquillo/crud-assistant/tree/0.3.0"
+                "source": "https://github.com/juaniquillo/crud-assistant/tree/0.4.0"
             },
-            "time": "2026-11-06T21:11:35+00:00",
-            "published-time": "2026-11-06T21:12:32+00:00"
+            "time": "2026-12-18T18:49:18+00:00",
+            "published-time": "2026-12-18T18:50:08+00:00"
         },
         {
             "name": "juaniquillo/flux-backend-components",
-            "version": "v0.4.0",
+            "version": "v0.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/juaniquillo/flux-backend-components.git",
-                "reference": "e69755bb2c259a428454b90026f403fcf3b1a2d2"
+                "reference": "129c1d1f3b852b70a58e20cd6838653dab15410a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/juaniquillo/flux-backend-components/zipball/e69755bb2c259a428454b90026f403fcf3b1a2d2",
-                "reference": "e69755bb2c259a428454b90026f403fcf3b1a2d2",
+                "url": "https://api.github.com/repos/juaniquillo/flux-backend-components/zipball/129c1d1f3b852b70a58e20cd6838653dab15410a",
+                "reference": "129c1d1f3b852b70a58e20cd6838653dab15410a",
                 "shasum": ""
             },
             "require": {
                 "illuminate/support": "^12.0||^13.0",
-                "juaniquillo/base-backend-component": "^0.1.0",
-                "juaniquillo/laravel-backend-component": "^0.12.0",
+                "juaniquillo/base-backend-component": "^0.2.0",
+                "juaniquillo/laravel-backend-component": "^0.13.0",
                 "livewire/flux": "^2.0",
-                "php": "^8.3"
+                "php": "^8.4"
             },
             "require-dev": {
                 "larastan/larastan": "^3.9",
@@ -1861,38 +1862,39 @@
             ],
             "support": {
                 "issues": "https://github.com/juaniquillo/flux-backend-components/issues",
-                "source": "https://github.com/juaniquillo/flux-backend-components/tree/v0.4.0"
+                "source": "https://github.com/juaniquillo/flux-backend-components/tree/v0.5.1"
             },
-            "time": "2026-11-11T23:04:36+00:00",
-            "published-time": "2026-11-11T23:05:18+00:00"
+            "time": "2026-12-25T21:41:54+00:00",
+            "published-time": "2026-12-25T21:42:42+00:00"
         },
         {
             "name": "juaniquillo/input-component-action",
-            "version": "v0.3.0",
+            "version": "v0.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/juaniquillo/input-component-action.git",
-                "reference": "88e8f059f0b7ad5c996fe579a22f4ea1f979b727"
+                "reference": "773bcf325203ce13ef62a24bc379c4494eb2ca5d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/juaniquillo/input-component-action/zipball/88e8f059f0b7ad5c996fe579a22f4ea1f979b727",
-                "reference": "88e8f059f0b7ad5c996fe579a22f4ea1f979b727",
+                "url": "https://api.github.com/repos/juaniquillo/input-component-action/zipball/773bcf325203ce13ef62a24bc379c4494eb2ca5d",
+                "reference": "773bcf325203ce13ef62a24bc379c4494eb2ca5d",
                 "shasum": ""
             },
             "require": {
                 "illuminate/support": "^12.0||^13.0",
-                "juaniquillo/base-backend-component": "^0.1.0",
-                "juaniquillo/crud-assistant": "^0.3.0",
-                "juaniquillo/laravel-backend-component": "^0.12.0",
-                "php": "^8.3"
+                "juaniquillo/base-backend-component": "^0.2.0",
+                "juaniquillo/crud-assistant": "^0.4.0",
+                "juaniquillo/laravel-backend-component": "^0.13.0",
+                "php": "^8.4"
             },
             "require-dev": {
                 "larastan/larastan": "^3.9",
                 "laravel/pao": "^1.1",
                 "laravel/pint": "^1.27",
                 "orchestra/testbench": "^10.9",
-                "pestphp/pest": "^4.4"
+                "pestphp/pest": "^4.4",
+                "rector/rector": "^2.1"
             },
             "type": "library",
             "extra": {
@@ -1921,31 +1923,31 @@
             "homepage": "https://github.com/juaniquillo/input-component-action",
             "support": {
                 "issues": "https://github.com/juaniquillo/input-component-action/issues",
-                "source": "https://github.com/juaniquillo/input-component-action/tree/v0.3.0"
+                "source": "https://github.com/juaniquillo/input-component-action/tree/v0.4.1"
             },
-            "time": "2026-11-12T02:24:15+00:00",
-            "published-time": "2026-11-12T02:24:44+00:00"
+            "time": "2026-12-25T22:40:34+00:00",
+            "published-time": "2026-12-25T22:41:06+00:00"
         },
         {
             "name": "juaniquillo/laravel-backend-component",
-            "version": "v0.12.1",
+            "version": "v0.13.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/juaniquillo/laravel-backend-component.git",
-                "reference": "9a4e6f1847b4d54a95a2da416364c923dc0e801b"
+                "reference": "2e01b15197744449e8b2b4b8238c189f69304fa9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/juaniquillo/laravel-backend-component/zipball/9a4e6f1847b4d54a95a2da416364c923dc0e801b",
-                "reference": "9a4e6f1847b4d54a95a2da416364c923dc0e801b",
+                "url": "https://api.github.com/repos/juaniquillo/laravel-backend-component/zipball/2e01b15197744449e8b2b4b8238c189f69304fa9",
+                "reference": "2e01b15197744449e8b2b4b8238c189f69304fa9",
                 "shasum": ""
             },
             "require": {
                 "illuminate/contracts": "^11.0||^12.0||^13.0",
                 "illuminate/support": "^11.0||^12.0||^13.0",
                 "illuminate/view": "^11.0||^12.0||^13.0",
-                "juaniquillo/base-backend-component": "^0.1.0",
-                "php": "^8.3",
+                "juaniquillo/base-backend-component": "^0.2.0",
+                "php": "^8.4",
                 "psr/simple-cache": "^3.0",
                 "spatie/laravel-package-tools": "^1.16"
             },
@@ -1957,7 +1959,8 @@
                 "phpstan/extension-installer": "^1.3",
                 "phpstan/phpstan-deprecation-rules": "^2.0",
                 "phpstan/phpstan-phpunit": "^1.3||^2.0",
-                "phpunit/phpunit": "^11.3"
+                "phpunit/phpunit": "^11.3",
+                "rector/rector": "^2.1"
             },
             "type": "library",
             "extra": {
@@ -1992,7 +1995,7 @@
                 "laravel-backend-component"
             ],
             "support": {
-                "source": "https://github.com/juaniquillo/laravel-backend-component/tree/v0.12.1"
+                "source": "https://github.com/juaniquillo/laravel-backend-component/tree/v0.13.1"
             },
             "funding": [
                 {
@@ -2000,21 +2003,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-17T16:29:12+00:00",
-            "published-time": "2026-12-17T16:30:13+00:00"
+            "time": "2026-12-25T19:58:33+00:00",
+            "published-time": "2026-12-25T19:59:11+00:00"
         },
         {
             "name": "juaniquillo/laravel-model-actions",
-            "version": "v0.2.0",
+            "version": "v0.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/juaniquillo/laravel-model-actions.git",
-                "reference": "50162c301f845911c13a7fbd11746e433291ad71"
+                "reference": "3187366e3ed0cd6b6130d4757d487cc0253c6ce6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/juaniquillo/laravel-model-actions/zipball/50162c301f845911c13a7fbd11746e433291ad71",
-                "reference": "50162c301f845911c13a7fbd11746e433291ad71",
+                "url": "https://api.github.com/repos/juaniquillo/laravel-model-actions/zipball/3187366e3ed0cd6b6130d4757d487cc0253c6ce6",
+                "reference": "3187366e3ed0cd6b6130d4757d487cc0253c6ce6",
                 "shasum": ""
             },
             "require": {
@@ -2022,8 +2025,8 @@
                 "illuminate/contracts": "^12.0||^13.0",
                 "illuminate/database": "^12.0||^13.0",
                 "illuminate/support": "^12.0||^13.0",
-                "juaniquillo/crud-assistant": "^0.3.0",
-                "php": "^8.3"
+                "juaniquillo/crud-assistant": "^0.4.0",
+                "php": "^8.4"
             },
             "require-dev": {
                 "larastan/larastan": "^3.9",
@@ -2079,31 +2082,31 @@
             ],
             "support": {
                 "issues": "https://github.com/juaniquillo/laravel-model-actions/issues",
-                "source": "https://github.com/juaniquillo/laravel-model-actions/tree/v0.2.0"
+                "source": "https://github.com/juaniquillo/laravel-model-actions/tree/v0.3.0"
             },
-            "time": "2026-11-20T15:55:27+00:00",
-            "published-time": "2026-11-20T15:56:33+00:00"
+            "time": "2026-12-24T22:03:06+00:00",
+            "published-time": "2026-12-24T22:03:37+00:00"
         },
         {
             "name": "juaniquillo/table-component-action",
-            "version": "v0.2.0",
+            "version": "v0.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/juaniquillo/table-component-action.git",
-                "reference": "18f9877e7f9f47d09c706a51bbe71f4bf965f222"
+                "reference": "9a801f6bb3722d69e7778c52ccb859e22eae5736"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/juaniquillo/table-component-action/zipball/18f9877e7f9f47d09c706a51bbe71f4bf965f222",
-                "reference": "18f9877e7f9f47d09c706a51bbe71f4bf965f222",
+                "url": "https://api.github.com/repos/juaniquillo/table-component-action/zipball/9a801f6bb3722d69e7778c52ccb859e22eae5736",
+                "reference": "9a801f6bb3722d69e7778c52ccb859e22eae5736",
                 "shasum": ""
             },
             "require": {
                 "illuminate/database": "^11.0||^12.0||^13.0",
                 "illuminate/support": "^11.0||^12.0||^13.0",
-                "juaniquillo/crud-assistant": "^0.3.0",
-                "juaniquillo/laravel-backend-component": "^0.12.0",
-                "php": "^8.3"
+                "juaniquillo/crud-assistant": "^0.4.0",
+                "juaniquillo/laravel-backend-component": "^0.13.0",
+                "php": "^8.4"
             },
             "require-dev": {
                 "larastan/larastan": "^3.15",
@@ -2151,8 +2154,8 @@
                 "issues": "https://github.com/juaniquillo/table-component-action/issues",
                 "source": "https://github.com/juaniquillo/table-component-action"
             },
-            "time": "2026-11-18T15:46:57+00:00",
-            "published-time": "2026-11-18T15:47:31+00:00"
+            "time": "2026-12-25T22:22:03+00:00",
+            "published-time": "2026-12-25T22:22:43+00:00"
         },
         {
             "name": "juststeveking/resume-php",
@@ -2289,16 +2292,16 @@
         },
         {
             "name": "laravel/framework",
-            "version": "v13.48.0",
+            "version": "v13.49.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/framework.git",
-                "reference": "f0d2a18ff7f856fc4b7a3a902af1829aa1b5c29f"
+                "reference": "c784622ee7ca60c909fe97bd02acbd26bc1df6ac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/framework/zipball/f0d2a18ff7f856fc4b7a3a902af1829aa1b5c29f",
-                "reference": "f0d2a18ff7f856fc4b7a3a902af1829aa1b5c29f",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/c784622ee7ca60c909fe97bd02acbd26bc1df6ac",
+                "reference": "c784622ee7ca60c909fe97bd02acbd26bc1df6ac",
                 "shasum": ""
             },
             "require": {
@@ -2518,8 +2521,8 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-16T15:02:24+00:00",
-            "published-time": "2026-12-16T15:02:34+00:00"
+            "time": "2026-12-22T15:23:42+00:00",
+            "published-time": "2026-12-22T15:23:52+00:00"
         },
         {
             "name": "laravel/passkeys",
@@ -2847,16 +2850,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.14",
+            "version": "2.11.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39"
+                "reference": "e2a3df68b1ab87afda1929016432f63f9c429809"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
-                "reference": "c71371e7c54f5b3c2b935d729ed0f61f3a74ea39",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/e2a3df68b1ab87afda1929016432f63f9c429809",
+                "reference": "e2a3df68b1ab87afda1929016432f63f9c429809",
                 "shasum": ""
             },
             "require": {
@@ -2893,7 +2896,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "2.11-dev"
+                    "dev-main": "2.12-dev"
                 }
             },
             "autoload": {
@@ -2946,8 +2949,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-17T13:36:52+00:00",
-            "published-time": "2026-12-17T13:42:52+00:00"
+            "time": "2026-12-25T14:33:09+00:00",
+            "published-time": "2026-12-25T14:39:09+00:00"
         },
         {
             "name": "league/config",
@@ -3906,16 +3909,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.16.0",
+            "version": "3.16.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c"
+                "reference": "c4507bf22f272f3d632e77322a5e17a86f1de766"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
-                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/c4507bf22f272f3d632e77322a5e17a86f1de766",
+                "reference": "c4507bf22f272f3d632e77322a5e17a86f1de766",
                 "shasum": ""
             },
             "require": {
@@ -4004,8 +4007,8 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-12-17T21:43:21+00:00",
-            "published-time": "2026-12-17T21:57:37+00:00"
+            "time": "2026-12-21T21:25:25+00:00",
+            "published-time": "2026-12-21T21:38:54+00:00"
         },
         {
             "name": "nette/schema",
